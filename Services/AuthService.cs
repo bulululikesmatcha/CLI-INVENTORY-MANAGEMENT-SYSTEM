@@ -22,7 +22,6 @@ namespace InventorySystem.Services
             _idCounter = 1;
 
             _users.Add(new User(_idCounter++, "admin", "admin123", "Admin"));
-            _users.Add(new User(_idCounter++, "staff1", "staff123", "Staff"));
         }
 
         public bool Login()
